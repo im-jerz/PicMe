@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-cream-100 text-ink font-body antialiased;
+  /* subtle paper dot-grid — the scrapbook base */
+  background-image: radial-gradient(
+    rgba(43, 27, 46, 0.07) 1.1px,
+    transparent 1.1px
+  );
+  background-size: 24px 24px;
+}
+
+/* Quirky display type: Fraunces with extra SOFT + WONK for a hand-cut feel */
+.font-display {
+  font-variation-settings: "SOFT" 60, "WONK" 1;
+  letter-spacing: -0.01em;
+}
+
+/* Marker-highlight text (wordmark / section titles) */
+.marker {
+  background: linear-gradient(
+    transparent 58%,
+    #FFD97A 58%,
+    #FFD97A 94%,
+    transparent 94%
+  );
+  padding: 0 0.1em;
+}
+
+.marker-pink {
+  background: linear-gradient(
+    transparent 58%,
+    #FFC2D6 58%,
+    #FFC2D6 94%,
+    transparent 94%
+  );
+  padding: 0 0.1em;
+}
+
+/* Washi tape strip used on cards */
+.tape {
+  position: absolute;
+  width: 96px;
+  height: 26px;
+  background: rgba(255, 217, 122, 0.85);
+  border-left: 2px dashed rgba(43, 27, 46, 0.25);
+  border-right: 2px dashed rgba(43, 27, 46, 0.25);
+  box-shadow: 0 1px 0 rgba(43, 27, 46, 0.12);
+}
+
+/* Chunky focus ring that matches the sticker style */
+:focus-visible {
+  outline: 3px solid #ff3d84;
+  outline-offset: 2px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+::-webkit-scrollbar-track {
+  background: #fff7ea;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b1b2e;
+  border-radius: 9999px;
+  border: 3px solid #fff7ea;
+}
+
+/* Hide number input spinners (unused today, kept tidy) */
+input[type="file"] {
+  display: none;
+}
