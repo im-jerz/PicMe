@@ -46,7 +46,7 @@
 
 ## 6. Issues and Limitations
 - The clone command uses a `<your-username>` placeholder until the real GitHub
-  remote is configured.
+  remote is configured; the repository name is **PicMe**.
 - No automated tests; no application build validation was needed for
   documentation-only changes.
 
@@ -62,5 +62,5 @@
 
 ## 9. Next Session Instructions
 - Continue from `Session/CURRENT_STATE.md`.
-- When the GitHub remote exists, replace `https://github.com/<your-username>/picme-photobooth.git`
+- When the GitHub remote exists, replace `https://github.com/<your-username>/PicMe.git`
   in `README.md` with the real URL and add a screenshot section.

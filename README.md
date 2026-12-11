@@ -83,8 +83,8 @@ No router, no state library, no backend.
 
 ```bash
 # clone the repository
-git clone https://github.com/<your-username>/picme-photobooth.git
-cd picme-photobooth
+git clone https://github.com/<your-username>/PicMe.git
+cd PicMe
 
 # install dependencies
 npm install
@@ -128,7 +128,7 @@ npm run preview   # preview the production build locally
 ## Project Structure
 
 ```text
-photobooth/
+PicMe/
 ├── index.html
 ├── package.json
 ├── vite.config.js
