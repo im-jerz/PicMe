@@ -2,10 +2,13 @@
 
 **A cute, sticker-zine photobooth that runs entirely in the browser.** Shoot a round, edit every frame, then compose the shots into one printable layout — filters, stickers, frames, backgrounds and all.
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-p1cme.netlify.app-FF3D84?logo=netlify&logoColor=white)](https://p1cme.netlify.app/)
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)](https://react.dev)
 [![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)](https://vite.dev)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+
+**Live demo:** [https://p1cme.netlify.app/](https://p1cme.netlify.app/)
 
 > **Privacy first:** there is no backend. Photos and videos never leave the device — everything is captured, edited and exported locally in the browser.
 
@@ -73,6 +76,8 @@ No router, no state library, no backend.
 ---
 
 ## Getting Started
+
+**Try it live:** [https://p1cme.netlify.app/](https://p1cme.netlify.app/)
 
 ### Prerequisites
 - **Node.js 18+** and npm

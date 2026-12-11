@@ -20,6 +20,8 @@
   - getting started (prereqs, clone/install/dev, production build, scripts)
   - app flow, project structure tree, design system
   - browser requirements, known limitations and credits.
+- Added the live demo URL (`https://p1cme.netlify.app/`) to the README badge
+  row and the Getting Started section.
 - No application code changed.
 
 ## 3. Files Modified
